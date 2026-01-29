@@ -1,0 +1,26 @@
+STATISTICAL ANALYSIS REPORT
+===========================
+
+DESCRIPTIVE SUMMARY
+- Mean Total Sales: $155,049.52
+- Median Total Sales: $139,335.50
+- Standard Deviation: $100,207.61
+- 95% Confidence Interval: $135,166.45 to $174,932.59
+- Margin of Error: $19,883.07
+
+CORRELATION ANALYSIS
+- Correlation (Sales-Marketing): 0.98
+- The correlation is strong and statistically significant (p < 0.001).
+
+HYPOTHESIS TESTING
+- ANOVA (Region): p = 0.8764 (Sales are consistent across regions)
+- T-test (Phone vs Laptop): p = 0.3770 (No significant difference in product revenue)
+
+REGRESSION ANALYSIS
+- R-squared: 0.9685
+- Marketing Spend explains 96.85% of the variance in Total Sales.
+
+BUSINESS INSIGHTS
+1. Marketing spend has a highly significant impact on sales.
+2. Sales performance across regions is consistent.
+3. Recommendations: Increase marketing budget for low-performing regions to leverage the high correlation.
