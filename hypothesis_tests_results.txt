@@ -1,0 +1,13 @@
+HYPOTHESIS TEST RESULTS
+==============================
+1. ANOVA (Sales across Regions):
+   F-statistic: 0.2284, p-value: 0.8764
+   Conclusion: Not Significant
+
+2. T-test (Phone vs Laptop Sales):
+   T-statistic: -0.8938, p-value: 0.3770
+   Conclusion: Not Significant
+
+3. Pearson Correlation (Marketing vs Sales):
+   Correlation: 0.9841, p-value: 0.0000
+   Conclusion: Significant
